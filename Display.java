@@ -47,6 +47,7 @@ public class Display extends JTextField {
     // Funkcja generuje wynik i podaje go jako String, aby następnie został wypisany na wyświetlaczu
     public String calulateResult(String value1, String value2, String action){
         String result = "";
+        //Zabezpieczenie przed rozwiązaniem na pustuch wartościach
         if (value1.equals("") || value2.equals("")) {
             setActionLock(true);
             result = "MissingArgs";
